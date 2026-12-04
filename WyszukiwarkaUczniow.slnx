@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../konsolowa/KonsolaUczniowie/KonsolaUczniowie.csproj" />
+  <Project Path="WyszukiwarkaUczniow.csproj" />
+</Solution>
